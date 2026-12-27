@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Brian Sanchez Saavedra</title>
+  <meta name="description" content="Mechanical and aerospace engineering projects by Brian Sanchez Saavedra." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ==================== NAVIGATION ==================== -->
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand">Brian Sanchez Saavedra</a>
+
+      <div class="nav-center">
+        <a href="projects.html" class="nav-link active" aria-current="page">Projects</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="resume.html" class="nav-link">Resume</a>
+      </div>
+
+      <div class="nav-actions">
+        <div class="email-copy-wrap">
+          <button type="button" class="email-copy-btn" data-copy-email="bcs225@cornell.edu" aria-label="Copy email address bcs225@cornell.edu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+            <span>bcs225@cornell.edu</span>
+          </button>
+          <span class="copied-pill" role="status" aria-live="polite">Copied!</span>
+        </div>
+
+        <a href="https://www.linkedin.com/in/briansanchez-saavedra" target="_blank" rel="noopener" class="nav-icon-btn nav-social" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+          </svg>
+        </a>
+
+        <a href="https://github.com/briansanchezsaavedra" target="_blank" rel="noopener" class="nav-icon-btn nav-social" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+          </svg>
+        </a>
+
+        <!-- OPTIONAL: Dark/Light Theme Toggle (Default is Dark) -->
+        <button type="button" class="nav-icon-btn theme-toggle" aria-label="Toggle dark and light theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" id="mobile-nav-toggle" class="nav-icon-btn nav-mobile-toggle" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation">
+    <div class="mobile-drawer-links">
+      <a href="projects.html" class="active">Projects</a>
+      <a href="about.html">About</a>
+      <a href="resume.html">Resume</a>
+    </div>
+    <div class="mobile-drawer-actions">
+      <div class="email-copy-wrap">
+        <button type="button" class="email-copy-btn" data-copy-email="bcs225@cornell.edu">bcs225@cornell.edu</button>
+        <span class="copied-pill">Copied!</span>
+      </div>
+      <a href="https://www.linkedin.com/in/briansanchez-saavedra" target="_blank" rel="noopener" class="nav-link">LinkedIn</a>
+      <a href="https://github.com/briansanchezsaavedra" target="_blank" rel="noopener" class="nav-link">GitHub</a>
+    </div>
+  </div>
+
+  <!-- ==================== PAGE HEADER ==================== -->
+  <header class="page-header">
+    <div class="container reveal">
+      <h1>Projects</h1>
+      <p>Click any card to open the full media gallery.</p>
+    </div>
+  </header>
+
+  <!-- ==================== TWO-TIER PROJECT ARCHIVE ==================== -->
+  <main class="section-tight">
+    <div class="container">
+
+      <!-- TOP TIER: MAJOR BUILDS -->
+      <section class="tier-block" aria-labelledby="tier-major-heading">
+        <div class="reveal">
+          <h2 id="tier-major-heading" class="tier-heading">Major Builds</h2>
+        </div>
+
+        <div class="projects-grid-major">
+
+          <!-- 1. Dual-Powered Diwheel -->
+          <button type="button" class="project-card reveal" style="--stagger: 0;" data-project="diwheel">
+            <div class="project-thumb">
+              <img src="images/diwheel-hero-weld.jpg" alt="MIG welding the 64-inch steel outer hoop of the Dual-Powered Diwheel" />
+            </div>
+            <div class="project-card-body">
+              <span class="project-card-meta">Team Lead · Aug. 2025 - June 2026</span>
+              <h3 class="project-card-title">Dual-Powered Diwheel</h3>
+              <p class="project-card-desc">
+                Led a 4-person team to design and build a 5'4" MIG-welded steel chassis and 64" rolled steel hoops using four Haas-milled aluminum welding jigs, waterjet-nested gussets, and lathe-machined suspension idlers. Verified past 190 lb with negligible visible flex.
+              </p>
+            </div>
+          </button>
+
+          <!-- 2. Cornell Racing: 2027 Sidepods -->
+          <button type="button" class="project-card reveal" style="--stagger: 1;" data-project="fsae-sidepods">
+            <div class="project-thumb">
+              <img src="images/fsae-sidepods.png" alt="Cornell Racing 2027 sidepod packaging sketch" />
+            </div>
+            <div class="project-card-body">
+              <span class="project-card-meta">Cornell Racing · Oct. 2026 - Present</span>
+              <h3 class="project-card-title">2027 FSAE Sidepods</h3>
+              <p class="project-card-desc">
+                Developing 2027 sidepod packaging concepts in Autodesk Inventor, Vault, and ANSYS, evaluating teardrop profiles to balance radiator cooling mass flow against external drag.
+              </p>
+            </div>
+          </button>
+
+          <!-- 3. Cornell Racing: 2027 Rear Jacking Bar -->
+          <button type="button" class="project-card reveal" style="--stagger: 0;" data-project="fsae-jacking-bar">
+            <div class="project-thumb">
+              <img src="images/fsae-jacking-bar.png" alt="Cornell Racing 2027 rear jacking bar load sketch" />
+            </div>
+            <div class="project-card-body">
+              <span class="project-card-meta">Cornell Racing · Oct. 2026 - Present</span>
+              <h3 class="project-card-title">2027 FSAE Rear Jacking Bar</h3>
+              <p class="project-card-desc">
+                Designing the 2027 rear jacking bar weldment from material selection and hand static load calculations through Inventor CAD, ANSYS stress checks, and shop fabrication.
+              </p>
+            </div>
+          </button>
+
+          <!-- 4. Steel Whipper Trebuchet (Portrait-Safe Thumbnail + Hover-to-Play Max Distance Clip) -->
+          <button type="button" class="project-card reveal" style="--stagger: 1;" data-project="trebuchet">
+            <div class="project-thumb video-thumb thumb-portrait">
+              <img src="images/trebuchet-finished.jpg" alt="" class="portrait-blur-bg" aria-hidden="true" />
+              <img src="images/trebuchet-finished.jpg" alt="Finished welded steel whipper trebuchet" class="portrait-fg" />
+              <video class="hover-video" data-src="videos/trebuchet-test.mp4" muted loop playsinline preload="none"></video>
+              <span class="video-badge" aria-hidden="true">&#9654; Hover to play</span>
+            </div>
+            <div class="project-card-body">
+              <span class="project-card-meta">Independent · Fall 2024</span>
+              <h3 class="project-card-title">Steel Whipper Trebuchet</h3>
+              <p class="project-card-desc">
+                MIG-welded 1/8" steel whipper trebuchet (18" frame, 1 kg brass counterweight) with an adjustable aluminum release pin tuned to switch between max height (11+ ft outdoor) and max distance (10+ ft indoor) launches.
+              </p>
+            </div>
+          </button>
+
+          <!-- 5. Fourier Epicycle Image Contour Tracer (Final MATLAB Trace Thumbnail + Hover-to-Play) -->
+          <button type="button" class="project-card reveal" style="--stagger: 0;" data-project="fourier">
+            <div class="project-thumb video-thumb" style="background: #ffffff;">
+              <img src="images/f1-source.png" alt="Final MATLAB Fourier epicycle trace of a Williams F1 car" style="object-fit: contain; padding: 12px;" />
+              <video class="hover-video" data-src="videos/f1-epicycle.mp4" muted loop playsinline preload="none"></video>
+              <span class="video-badge" aria-hidden="true">&#9654; Hover to play</span>
+            </div>
+            <div class="project-card-body">
+              <span class="project-card-meta">Independent · Fall 2026</span>
+              <h3 class="project-card-title">Fourier Epicycle Image Contour Tracer</h3>
+              <p class="project-card-desc">
+                Built in MATLAB from MATH 2930 Fourier series theory to extract and stitch 477 contours (5,177 points) of a Williams F1 car silhouette, rank FFT harmonics by amplitude, and animate epicycles at a fixed frame count.
+              </p>
+            </div>
+          </button>
+
+          <!-- 6. Omnidirectional Combat Robot (Hover-to-Play Silent Video) -->
+          <button type="button" class="project-card reveal" style="--stagger: 1;" data-project="combat-robot">
+            <div class="project-thumb video-thumb">
+              <video src="videos/battlebot-demo.mp4#t=0.8" muted playsinline preload="metadata" aria-label="Omnidirectional mecanum combat robot preview"></video>
+              <video class="hover-video" data-src="videos/battlebot-demo.mp4" muted loop playsinline preload="none"></video>
+              <span class="video-badge" aria-hidden="true">&#9654; Hover to play</span>
+            </div>
+            <div class="project-card-body">
+              <span class="project-card-meta">Designer &amp; Programmer · Aug. - Dec. 2024</span>
+              <h3 class="project-card-title">Omnidirectional Combat Robot</h3>
+              <p class="project-card-desc">
+                Custom Fusion 360 laser-cut 1/8" plywood chassis reinforced with finger joints and 32 3D-printed L-brackets, running VEX V5 Smart Motors, 4 VEX mecanum wheels, VEXcode C++, and a gear-reduced smashing arm.
+              </p>
+            </div>
+          </button>
+
+        </div>
+      </section>
+
+      <!-- LOWER TIER: SMALLER FABRICATION BUILDS -->
+      <section class="tier-block" aria-labelledby="tier-compact-heading">
+        <div class="reveal">
+          <h2 id="tier-compact-heading" class="tier-heading">Fabrication Builds</h2>
+        </div>
+
+        <div class="projects-grid-compact">
+
+          <!-- 7. CNC-Milled Desk Organizer -->
+          <button type="button" class="project-card reveal" style="--stagger: 0;" data-project="desk-organizer">
+            <div class="project-thumb">
+              <img src="images/desk-finished.jpg" alt="Painted CNC-milled plywood desk organizer in use" />
+            </div>
+            <div class="project-card-body">
+              <span class="project-card-meta">Independent · Jan. 2025</span>
+              <h3 class="project-card-title">CNC-Milled Desk Organizer</h3>
+              <p class="project-card-desc">
+                1/2" plywood organizer programmed in Fusion 360 CAM with 1/8" endmill dogbone finger joints, sliding dado shelves, and caliper-fit MagSafe and G Pro mouse pockets.
+              </p>
+            </div>
+          </button>
+
+          <!-- 8. Injection-Molded Lacrosse End Cap -->
+          <button type="button" class="project-card reveal" style="--stagger: 1;" data-project="lacrosse-cap">
+            <div class="project-thumb">
+              <img src="images/lacrosse-mold.jpg" alt="Injection-molded ABS lacrosse end cap next to Haas-milled aluminum mold" />
+            </div>
+            <div class="project-card-body">
+              <span class="project-card-meta">Independent · May 2025</span>
+              <h3 class="project-card-title">Injection-Molded Lacrosse End Cap</h3>
+              <p class="project-card-desc">
+                Milled an aluminum mold cavity on a Haas Mini Mill in Fusion 360 CAM and injected ABS, orienting the parting line vertically so the hollow core ejects cleanly.
+              </p>
+            </div>
+          </button>
+
+          <!-- 9. Welded Steel Penrose Triangle -->
+          <button type="button" class="project-card reveal" style="--stagger: 2;" data-project="penrose">
+            <div class="project-thumb">
+              <img src="images/penrose-welded.jpg" alt="Welded 1-inch square steel Penrose triangle optical illusion" />
+            </div>
+            <div class="project-card-body">
+              <span class="project-card-meta">Independent · Nov. 2025</span>
+              <h3 class="project-card-title">Welded Steel Penrose Triangle</h3>
+              <p class="project-card-desc">
+                1" x 1/8" square steel tubing modeled in Fusion 360 with opposing 45-degree and diagonal cuts so the 3D weldment locks into an impossible triangle from one camera angle.
+              </p>
+            </div>
+          </button>
+
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Brian Sanchez Saavedra &middot; Mechanical Engineering, Cornell University</span>
+      <div class="footer-links">
+        <button type="button" class="footer-copy-link" data-copy-email="bcs225@cornell.edu">bcs225@cornell.edu</button>
+        <a href="https://www.linkedin.com/in/briansanchez-saavedra" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/briansanchezsaavedra" target="_blank" rel="noopener">GitHub</a>
+        <a href="resume.html">Resume</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== SPLIT-SCREEN PROJECT MODAL ==================== -->
+  <div id="project-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel">
+      <button type="button" id="modal-close" class="modal-close-btn" aria-label="Close project details">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <!-- Left Column: Optional Tabs + Media Carousel -->
+      <div class="modal-media-col">
+        <div id="modal-tabs" class="modal-tabs" style="display: none;"></div>
+
+        <div style="position: relative; flex: 1; display: flex;">
+          <div id="carousel-stage" class="carousel-stage" style="width: 100%;"></div>
+
+          <button type="button" id="carousel-prev" class="carousel-nav-btn carousel-prev" aria-label="Previous slide">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
+
+          <button type="button" id="carousel-next" class="carousel-nav-btn carousel-next" aria-label="Next slide">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+
+        <div class="carousel-footer">
+          <span id="carousel-caption" class="carousel-caption"></span>
+          <div id="carousel-dots" class="carousel-dots"></div>
+        </div>
+      </div>
+
+      <!-- Right Column: Clean Engineering Write-Up -->
+      <div class="modal-copy-col">
+        <div id="modal-meta" class="modal-meta"></div>
+        <h2 id="modal-title" class="modal-title"></h2>
+        <p id="modal-summary" class="modal-summary"></p>
+
+        <ul id="modal-bullets" class="clean-list"></ul>
+
+        <div id="modal-edge-case" class="note-callout" style="display: none;">
+          <div class="note-callout-title">What Went Wrong / Edge Cases</div>
+          <p id="modal-edge-case-text"></p>
+        </div>
+
+        <div id="modal-tags" class="tag-list"></div>
+        <div id="modal-links" class="modal-links"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== LIGHTBOX (For Zooming 2x2 Comparison Cells) ==================== -->
+  <div id="image-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Expanded image view">
+    <img id="lightbox-img" src="" alt="" />
+    <p id="lightbox-caption" class="lightbox-caption"></p>
+  </div>
+
+  <!-- ==================== PROJECT DATA REGISTRY ==================== -->
+  <script>
+    window.PROJECTS_DATA = {
+      'diwheel': {
+        meta: 'Team Lead · Aug. 2025 - June 2026',
+        title: 'Dual-Powered Diwheel',
+        summary: 'Led a four-person team to design, CAM-program, and build a 5\'4" hubless diwheel prototype around parallel 64-inch rolled steel outer hoops and a triangular-prism steel chassis.',
+        bullets: [
+          '<strong>Structural Chassis and Waterjet Nesting:</strong> MIG-welded a 5\'4" triangular-prism frame from 1" x 1" x 1/16" square steel tubing and 1/8" waterjet-cut steel gussets manually nested inside the hoop arc cutouts in Fusion 360 CAM.',
+          '<strong>64" Rolled Hoops and Four CNC Jigs:</strong> Built 64" outer hoops from 1/8" x 1.5" rolled steel strips sandwiched between segmented waterjet rings, using four parametric CNC aluminum welding jigs milled on a Haas Mini Mill to hold rail concentricity.',
+          '<strong>Suspension and Load Test:</strong> Bored aluminum stock on the manual lathe to make 0.95"-thick idler wheels (training teammates on lathe operation) mounted on a 4-hole spring-tensioned arm. Load-tested the frame past 190 lb with negligible visible flex.',
+          '<strong>Differential Concept (CAD Only):</strong> Modeled a modified dual-freewheel differential concept to decouple future pedal and motor inputs. Schedule constraints from welding the 64" hoops meant the drivetrain and teammate-led electronics were not installed before the deadline.'
+        ],
+        edgeCases: 'CNC spindle heat drift initially caused our Haas-milled aluminum jigs to swing from too tight to too loose under identical CAM. Pre-warming the mill on lower-tolerance parts and updating parametric Fusion 360 slots with caliper-measured steel stock fixed the fit. I also lowered MIG voltage and current to weld thin 1/16" tubing to 1/8" gussets cleanly without burn-through.',
+        tags: ['Team Lead', 'Fusion 360 CAD/CAM', 'MIG Welding', 'Haas Mini Mill', 'Waterjet', 'Manual Lathe'],
+        tabs: [
+          {
+            label: 'Overview',
+            media: [
+              { type: 'img', src: 'images/diwheel-frame.jpg', caption: 'Completed 5\'4" triangular-prism MIG-welded steel frame (tested past 190 lb).' },
+              { type: 'img', src: 'images/diwheel-cad-full.png', cadBg: true, caption: 'Full Fusion 360 assembly of the 64" hoops, chassis, and idler layout.' },
+              { type: 'img', src: 'images/diwheel-hero-weld.jpg', caption: 'MIG welding the 64" steel outer hoop while the CNC aluminum jigs clamp the arc.' }
+            ]
+          },
+          {
+            label: '64" Hoops & Jigs',
+            media: [
+              { type: 'img', src: 'images/diwheel-hoop.jpg', caption: 'Completed 64-inch rolled and welded steel outer hoop.' },
+              { type: 'img', src: 'images/diwheel-outer-setup.jpg', caption: 'Welding table setup with the CNC aluminum jigs holding the hoop rail perpendicular.' },
+              { type: 'img', src: 'images/diwheel-cnc-haas.jpg', caption: 'Machining the aluminum welding fixtures on a Haas Mini Mill.' },
+              { type: 'img', src: 'images/diwheel-waterjet-cam.png', cadBg: true, caption: 'Manual Fusion 360 waterjet nesting placing gussets inside the hoop arc cutouts.' }
+            ]
+          },
+          {
+            label: 'Frame & Suspension',
+            media: [
+              { type: 'img', src: 'images/diwheel-table-jig.jpg', caption: 'Waterjet steel gussets clamped flush as guides on the welding table.' },
+              {
+                type: 'compare',
+                before: 'images/diwheel-suspension-cad.png',
+                after: 'images/diwheel-suspension.jpg',
+                beforeLabel: 'Fusion 360 CAD',
+                afterLabel: 'Fabricated Hardware',
+                caption: 'Drag slider to compare Fusion 360 CAD with the machined aluminum idler and 4-hole spring preload arm.'
+              },
+              { type: 'img', src: 'images/diwheel-lathe-lead.jpg', caption: 'Teaching teammates how to bore concentric idler holes on the manual lathe.' }
+            ]
+          },
+          {
+            label: 'Differential CAD',
+            media: [
+              { type: 'img', src: 'images/diwheel-diff-cad.png', cadBg: true, caption: 'CAD-architected dual-freewheel modified differential concept for future drivetrain work.' }
+            ]
+          }
+        ]
+      },
+
+      'fsae-sidepods': {
+        meta: 'Cornell Racing · Oct. 2026 - Present',
+        title: '2027 FSAE Sidepods',
+        summary: 'Contributing to aerodynamic packaging on Cornell Racing\'s 2027 Formula SAE vehicle. Currently focused on concept layouts and airflow tradeoffs prior to full CAD and CFD iteration.',
+        bullets: [
+          '<strong>Cooling vs. Drag Tradeoff:</strong> Evaluating teardrop sidepod shaping to route clean airflow through the radiator core while limiting frontal area and external drag.',
+          '<strong>Packaging Constraints:</strong> Learning how chassis geometry, ruleset templates, and internal component clearance drive outer aero surfaces inside Autodesk Inventor and Vault.',
+          '<strong>IP Protection:</strong> 2027 CAD geometry and ANSYS analysis outputs are restricted during competition season and are available for a live walkthrough on request.'
+        ],
+        tags: ['Autodesk Inventor', 'Autodesk Vault', 'ANSYS', 'Aerodynamic Packaging'],
+        media: [
+          { type: 'img', src: 'images/fsae-sidepods.png', caption: 'Conceptual sketch. 2027 CAD and analysis are restricted during active competition season.' }
+        ]
+      },
+
+      'fsae-jacking-bar': {
+        meta: 'Cornell Racing · Oct. 2026 - Present',
+        title: '2027 FSAE Rear Jacking Bar',
+        summary: 'Designing the rear jacking bar weldment for Cornell Racing\'s 2027 vehicle, moving from first-principles hand sizing toward Inventor CAD, ANSYS FEA, and shop fabrication.',
+        bullets: [
+          '<strong>Static Load Sizing:</strong> Running preliminary hand calculations and material selection to size weldment tubing for vertical lift loads and chassis hardpoint reactions.',
+          '<strong>Design-to-Shop Workflow:</strong> Learning team revision control in Autodesk Vault and preparing geometry for ANSYS stress validation and manual shop fabrication.',
+          '<strong>IP Protection:</strong> 2027 vehicle drawings and FEA results are restricted during competition season and are available for a live walkthrough on request.'
+        ],
+        tags: ['Autodesk Inventor', 'Autodesk Vault', 'ANSYS', 'Static Load Calcs', 'Weldment Design'],
+        media: [
+          { type: 'img', src: 'images/fsae-jacking-bar.png', caption: 'Conceptual sketch. 2027 CAD and analysis are restricted during active competition season.' }
+        ]
+      },
+
+      'trebuchet': {
+        meta: 'Independent · Fall 2024',
+        title: 'Steel Whipper Trebuchet',
+        summary: 'MIG-welded 1/8" steel whipper trebuchet (18" frame, 1/2" steel bar, 1 kg brass counterweight) built to switch between max height and max distance ping pong ball launches.',
+        bullets: [
+          '<strong>Mechanism Selection:</strong> Picked a folding whipper layout over a floating-arm rail design to avoid steel-on-steel sliding friction on a two-week build schedule while keeping the arm folded inside the at-rest height limit.',
+          '<strong>Wood Prototype Validation:</strong> Built a laser-cut wood test unit first to confirm flip-over kinematics, widen the lower cross-braces, and refine the sling attachment point.',
+          '<strong>Adjustable Release Pin:</strong> Added a bolt-and-nut aluminum pin with rounded edges at the arm tip and used test video to dial pin angles for 11+ ft outdoor height throws and 10+ ft indoor distance throws.'
+        ],
+        tags: ['MIG Welding', '1/8" Steel', 'Fusion 360', 'Laser-Cut Prototype'],
+        media: [
+          { type: 'img', src: 'images/trebuchet-finished.jpg', caption: 'Finished MIG-welded steel whipper trebuchet (18" frame, 1 kg brass counterweight).' },
+          { type: 'video', src: 'videos/trebuchet-test.mp4', caption: 'Max distance launch test clip (steel build).' },
+          { type: 'video', src: 'videos/trebuchet-height.mp4', caption: 'Max height launch test clip (adjusted release pin angle).' },
+          { type: 'video', src: 'videos/trebuchet-proto.mp4', caption: 'Laser-cut wood prototype test verifying whipper kinematics before welding steel.' },
+          { type: 'img', src: 'images/trebuchet-proto.jpg', caption: 'Laser-cut wood prototype used to tune arm ratios and cross-bracing.' }
+        ]
+      },
+
+      'fourier': {
+        meta: 'Independent · Fall 2026',
+        title: 'Fourier Epicycle Image Contour Tracer',
+        summary: 'MATLAB script built from MATH 2930 Fourier series theory to convert raster line art into rotating complex epicycles.',
+        bullets: [
+          '<strong>Multi-Contour Stitching:</strong> Converts input images to grayscale, extracts and stitches 477 separate contours (5,177 boundary points on a Williams F1 car silhouette), and maps coordinates into the complex plane.',
+          '<strong>FFT Harmonic Ranking:</strong> Computes discrete Fourier coefficients via FFT and ranks rotating vectors by amplitude so fine detail converges cleanly.',
+          '<strong>Fixed Frame Counter:</strong> Updates MATLAB plot handles in vectorized steps across a fixed frame count so high-resolution contours stay smooth without dragging playback speed.'
+        ],
+        edgeCases: 'The script struggles on very dark or low-contrast photos because compressed grayscale intensity values sit too close together for midpoint thresholding to isolate one clean contour. Slide 4 compares the clean F1 trace against a dark-photo failure alongside both source inputs.',
+        tags: ['MATLAB', 'Fast Fourier Transform', 'MATH 2930', 'Vectorized Plotting'],
+        links: [
+          { label: 'View on GitHub ↗', href: 'https://github.com/briansanchezsaavedra' }
+        ],
+        media: [
+          { type: 'video', src: 'videos/f1-epicycle.mp4', caption: 'MATLAB epicycle animation tracing 477 contours (5,177 points) of a Williams F1 car.' },
+          { type: 'img', src: 'images/f1-source.png', cadBg: true, caption: 'Final MATLAB epicycle trace output reconstructed from ranked FFT harmonics.' },
+          { type: 'img', src: 'images/f1-input.png', cadBg: true, caption: 'Original Williams F1 line-art input fed into the MATLAB script.' },
+          {
+            type: 'quad-compare',
+            caption: 'Top: MATLAB trace outputs (clean F1 vs. low-contrast failure). Bottom: original source inputs. Click any panel to zoom.',
+            cells: [
+              { src: 'images/f1-source.png', label: 'Trace Output: Clean F1 Line Art', lightBg: true },
+              { src: 'images/fourier-dark-trace.png', label: 'Trace Output: Low-Contrast Failure', lightBg: true },
+              { src: 'images/f1-input.png', label: 'Source Input: Williams F1 Line Art', lightBg: true },
+              { src: 'images/fourier-dark-input.jpg', label: 'Source Input: Dark / Low-Contrast Photo', lightBg: false }
+            ]
+          }
+        ]
+      },
+
+      'combat-robot': {
+        meta: 'Designer & Programmer · Aug. - Dec. 2024',
+        title: 'Omnidirectional Combat Robot',
+        summary: 'Custom laser-cut plywood VEX V5 robot with holonomic mecanum drive and a gear-reduced vertical smashing paddle.',
+        bullets: [
+          '<strong>Custom Laser-Cut Chassis:</strong> Modeled a dual U-channel 1/8" plywood frame in Fusion 360 with finger joints, pre-measured VEX mounting holes, and 32 low-infill 3D-printed internal L-brackets for rigidity.',
+          '<strong>Holonomic Mecanum Control:</strong> Integrated a VEX V5 Brain, VEX V5 Smart Motors, and 4 VEX mecanum wheels programmed in VEXcode C++ for independent strafing, drive, and rotation.',
+          '<strong>Gear-Reduced Arm:</strong> Built a spur-gear train to step down a fixed high-speed VEX motor cartridge for higher torque on the smashing paddle.'
+        ],
+        edgeCases: 'Hard arm swings initially pitched the robot forward and lifted the rear wheels. Moving the VEX V5 battery pack to the back shifted the center of gravity behind the pivot and stopped the tipping.',
+        tags: ['VEX V5', 'VEXcode C++', 'Mecanum Drive', 'Fusion 360', 'Laser-Cut 1/8" Ply', '3D Printing'],
+        media: [
+          { type: 'video', src: 'videos/battlebot-demo.mp4', caption: 'Holonomic mecanum strafing and smashing arm test clip.' }
+        ]
+      },
+
+      /* ---- SMALLER BUILDS (NO TABS INSIDE THESE MODALS) ---- */
+      'desk-organizer': {
+        meta: 'Independent · Jan. 2025',
+        title: 'CNC-Milled Desk Organizer',
+        summary: '1/2" plywood desk organizer CAD/CAM\'d in Fusion 360 to learn 2.5D CNC router pocketing, joinery, and physical tolerance fit.',
+        bullets: [
+          '<strong>What I Learned (Endmill Geometry):</strong> Added dogbone corner fillets to internal finger joints so square tabs fit flush despite the 1/8" circular cutter radius.',
+          '<strong>Sliding Dado Shelves:</strong> Milled dado grooves into the side walls for removable folder shelves sized directly to physical folders and textbooks.',
+          '<strong>Caliper-Fit Pockets:</strong> Pocket-milled a recessed MagSafe charger well with a cable groove and a fitted tray for a Logitech G Pro mouse, finished with three coats of paint.'
+        ],
+        tags: ['Fusion 360 CAD/CAM', 'CNC Router', '1/8" Endmill', '1/2" Plywood'],
+        media: [
+          { type: 'img', src: 'images/desk-finished.jpg', caption: 'Finished 3-coat painted organizer in daily use.' },
+          { type: 'img', src: 'images/desk-cnc-raw.jpg', caption: 'Raw CNC-milled 1/2" plywood showing dogbone finger joints, dado slots, and MagSafe pocket.' }
+        ]
+      },
+
+      'lacrosse-cap': {
+        meta: 'Independent · May 2025',
+        title: 'Injection-Molded Lacrosse End Cap',
+        summary: 'CNC-milled aluminum injection mold and molded ABS lacrosse shaft end cap built to learn mold-making CAM and parting-line fundamentals.',
+        bullets: [
+          '<strong>What I Learned (Parting-Line Orientation):</strong> Oriented the hollow shaft cavity vertically instead of sideways so molten ABS fills evenly and the core pulls cleanly out of the mold without undercuts.',
+          '<strong>Haas Mini Mill CAM:</strong> Generated roughing and finishing toolpaths in Fusion 360 for a constrained aluminum billet with dowel alignment holes and a side gate.'
+        ],
+        tags: ['Haas Mini Mill', 'Fusion 360 CAM', 'Aluminum Mold', 'ABS Injection Molding'],
+        media: [
+          { type: 'img', src: 'images/lacrosse-mold.jpg', caption: 'Molded blue ABS end cap beside the Haas-milled aluminum mold cavity.' }
+        ]
+      },
+
+      'penrose': {
+        meta: 'Independent · Nov. 2025',
+        title: 'Welded Steel Penrose Triangle',
+        summary: 'MIG-welded 1" x 1/8" square steel Penrose triangle built to test compound 3D miter planning and angle-grinder finishing.',
+        bullets: [
+          '<strong>What I Learned (3D Miter Planning):</strong> Modeled the open assembly in Fusion 360 first to lay out opposing 45-degree miter directions before cutting steel.',
+          '<strong>Perspective-Lock Bevel:</strong> Cut a full corner-to-corner diagonal bevel on the top tube so a single face lines up visually with the back leg from the viewing angle.'
+        ],
+        tags: ['Fusion 360', '1" x 1/8" Steel Tube', 'MIG Welding', 'Angle Grinder'],
+        media: [
+          { type: 'img', src: 'images/penrose-welded.jpg', caption: 'Finished welded 1" square steel Penrose triangle from the illusion angle.' },
+          { type: 'img', src: 'images/penrose-cad.png', cadBg: true, caption: 'Fusion 360 CAD model checking opposing 45-degree and corner-to-corner cuts.' }
+        ]
+      }
+    };
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>

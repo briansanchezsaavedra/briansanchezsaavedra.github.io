@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brian Sanchez Saavedra | Mechanical Engineering</title>
+  <meta name="description" content="Mechanical Engineering portfolio of Brian Sanchez Saavedra at Cornell University." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-home">
+
+  <!-- ==================== NAVIGATION ==================== -->
+  <nav class="site-nav nav-over-hero" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand">Brian Sanchez Saavedra</a>
+
+      <div class="nav-center">
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="resume.html" class="nav-link">Resume</a>
+      </div>
+
+      <div class="nav-actions">
+        <div class="email-copy-wrap">
+          <button type="button" class="email-copy-btn" data-copy-email="bcs225@cornell.edu" aria-label="Copy email address bcs225@cornell.edu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+            <span>bcs225@cornell.edu</span>
+          </button>
+          <span class="copied-pill" role="status" aria-live="polite">Copied!</span>
+        </div>
+
+        <a href="https://www.linkedin.com/in/briansanchez-saavedra" target="_blank" rel="noopener" class="nav-icon-btn nav-social" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+          </svg>
+        </a>
+
+        <a href="https://github.com/briansanchezsaavedra" target="_blank" rel="noopener" class="nav-icon-btn nav-social" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+          </svg>
+        </a>
+
+        <!-- OPTIONAL: Dark/Light Theme Toggle (Default is Dark) -->
+        <button type="button" class="nav-icon-btn theme-toggle" aria-label="Toggle dark and light theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" id="mobile-nav-toggle" class="nav-icon-btn nav-mobile-toggle" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation">
+    <div class="mobile-drawer-links">
+      <a href="projects.html">Projects</a>
+      <a href="about.html">About</a>
+      <a href="resume.html">Resume</a>
+    </div>
+    <div class="mobile-drawer-actions">
+      <div class="email-copy-wrap">
+        <button type="button" class="email-copy-btn" data-copy-email="bcs225@cornell.edu">bcs225@cornell.edu</button>
+        <span class="copied-pill">Copied!</span>
+      </div>
+      <a href="https://www.linkedin.com/in/briansanchez-saavedra" target="_blank" rel="noopener" class="nav-link">LinkedIn</a>
+      <a href="https://github.com/briansanchezsaavedra" target="_blank" rel="noopener" class="nav-link">GitHub</a>
+    </div>
+  </div>
+
+  <!-- ==================== DARK WELDING-ARC HERO ==================== -->
+  <header class="hero">
+    <div class="hero-bg-layer" aria-hidden="true">
+      <!-- Dedicated homepage hero photo (falls back to diwheel-hero-weld.jpg until hero-main.jpg is added) -->
+      <img src="images/hero-main.jpg" data-fallback-src="images/diwheel-hero-weld.jpg" alt="" class="hero-bg-img" />
+    </div>
+    <div class="hero-scrim" aria-hidden="true"></div>
+    <div class="hero-arc-glow" aria-hidden="true"></div>
+
+    <div class="hero-inner">
+      <div class="hero-content">
+        <h1 class="hero-title">
+          <span class="sr-only">Hi, my name is Brian Sanchez Saavedra.</span>
+          <span id="hero-typewriter" data-text="Hi, my name is Brian Sanchez Saavedra." aria-hidden="true">Hi, my name is Brian Sanchez Saavedra.</span><span class="typewriter-cursor" aria-hidden="true"></span>
+        </h1>
+
+        <p class="hero-bio">
+          I study Mechanical Engineering at Cornell University and build hardware on Cornell Racing (Formula SAE). I like taking designs from CAD and CAM all the way to welded steel and machined parts.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-hero-primary">View Projects</a>
+          <a href="about.html" class="btn btn-hero-ghost">About Me</a>
+          <a href="resume.html" class="btn btn-hero-ghost">Resume</a>
+        </div>
+      </div>
+    </div>
+
+    <a href="#projects" class="scroll-cue" aria-label="Scroll down to projects">
+      <span>Scroll</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <polyline points="6 9 12 15 18 9"></polyline>
+      </svg>
+    </a>
+  </header>
+
+  <!-- ==================== HOMEPAGE PROJECTS SECTION ==================== -->
+  <main>
+    <section id="projects" class="section">
+      <div class="container" data-tabs-root>
+        <div class="projects-home-top reveal">
+          <h2 class="section-heading">Projects</h2>
+        </div>
+
+        <div class="project-subhead reveal">
+          <h3>Dual-Powered Diwheel</h3>
+          <span class="meta-line">Team Lead · Aug. 2025 - June 2026</span>
+        </div>
+
+        <!-- Subsystem Tabs -->
+        <div class="tabs-nav reveal" style="--stagger: 1;" role="tablist" aria-label="Dual-Powered Diwheel subsystems">
+          <button type="button" class="tab-trigger active" role="tab" aria-selected="true" data-tab-target="tab-overview">Overview</button>
+          <button type="button" class="tab-trigger" role="tab" aria-selected="false" data-tab-target="tab-hoops">64" Hoops &amp; CNC Jigs</button>
+          <button type="button" class="tab-trigger" role="tab" aria-selected="false" data-tab-target="tab-frame">Frame &amp; Suspension</button>
+          <button type="button" class="tab-trigger" role="tab" aria-selected="false" data-tab-target="tab-diff">Differential Concept</button>
+        </div>
+
+        <!-- TAB 1: Overview -->
+        <div id="tab-overview" class="tab-pane active" role="tabpanel">
+          <div class="featured-layout">
+            <div class="gallery-carousel reveal" data-gallery-id="overview">
+              <div class="gallery-stage-wrap">
+                <div class="gallery-toolbar">
+                  <span class="gallery-counter">1 / 3</span>
+                  <button type="button" class="gallery-grid-btn" aria-label="Toggle thumbnail grid view" title="View all images">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                      <circle cx="3" cy="3" r="1.4"></circle><circle cx="8" cy="3" r="1.4"></circle><circle cx="13" cy="3" r="1.4"></circle>
+                      <circle cx="3" cy="8" r="1.4"></circle><circle cx="8" cy="8" r="1.4"></circle><circle cx="13" cy="8" r="1.4"></circle>
+                      <circle cx="3" cy="13" r="1.4"></circle><circle cx="8" cy="13" r="1.4"></circle><circle cx="13" cy="13" r="1.4"></circle>
+                    </svg>
+                  </button>
+                </div>
+                <div class="gallery-stage"></div>
+                <button type="button" class="gallery-arrow prev" aria-label="Previous image">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                </button>
+                <button type="button" class="gallery-arrow next" aria-label="Next image">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </button>
+                <div class="gallery-grid-overlay"></div>
+              </div>
+              <div class="gallery-bar">
+                <span class="gallery-caption"></span>
+              </div>
+            </div>
+
+            <div class="featured-copy reveal" style="--stagger: 1;">
+              <h4>5'4" Hubless Structural Prototype</h4>
+              <p>
+                I led a four-person team to design, CAM-program, and build a hubless diwheel using parallel 64-inch rolled steel outer hoops and an internal triangular-prism chassis. I handled the Fusion 360 CAD/CAM, CNC aluminum welding jigs, waterjet nesting, MIG welding, and manual lathe training for the group.
+              </p>
+              <ul class="clean-list">
+                <li><strong>Built and Load-Tested:</strong> Fabricated both 64" outer hoops, the welded steel frame, four CNC aluminum jigs, and lathe-machined aluminum idler wheels on a 4-hole spring suspension arm. The chassis held over 190 lb with negligible visible flex.</li>
+                <li><strong>Project Scope:</strong> Welding the 64" hoops took most of our shop schedule, so the drivetrain and teammate-led electronics were not installed before the deadline. Finishing the frame and hoops to a solid standard left a rigid rolling chassis ready for future drivetrain work.</li>
+              </ul>
+
+              <div class="tag-list">
+                <span class="tag tag-accent">Team Lead</span>
+                <span class="tag">Fusion 360 CAD/CAM</span>
+                <span class="tag">MIG Welding</span>
+                <span class="tag">Haas Mini Mill</span>
+                <span class="tag">Waterjet</span>
+                <span class="tag">Manual Lathe</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 2: 64" Hoops & CNC Jigs -->
+        <div id="tab-hoops" class="tab-pane" role="tabpanel">
+          <div class="featured-layout">
+            <div class="gallery-carousel" data-gallery-id="hoops">
+              <div class="gallery-stage-wrap">
+                <div class="gallery-toolbar">
+                  <span class="gallery-counter">1 / 4</span>
+                  <button type="button" class="gallery-grid-btn" aria-label="Toggle thumbnail grid view" title="View all images">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                      <circle cx="3" cy="3" r="1.4"></circle><circle cx="8" cy="3" r="1.4"></circle><circle cx="13" cy="3" r="1.4"></circle>
+                      <circle cx="3" cy="8" r="1.4"></circle><circle cx="8" cy="8" r="1.4"></circle><circle cx="13" cy="8" r="1.4"></circle>
+                      <circle cx="3" cy="13" r="1.4"></circle><circle cx="8" cy="13" r="1.4"></circle><circle cx="13" cy="13" r="1.4"></circle>
+                    </svg>
+                  </button>
+                </div>
+                <div class="gallery-stage"></div>
+                <button type="button" class="gallery-arrow prev" aria-label="Previous image">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                </button>
+                <button type="button" class="gallery-arrow next" aria-label="Next image">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </button>
+                <div class="gallery-grid-overlay"></div>
+              </div>
+              <div class="gallery-bar">
+                <span class="gallery-caption"></span>
+              </div>
+            </div>
+
+            <div class="featured-copy">
+              <h4>Two-Stage Fixturing and Sheet Nesting</h4>
+              <p>
+                Each 64" hoop forms an H-channel from four-segment 1/8" waterjet steel side rings welded around a central 1/8" x 1.5" strip rolled on a 3-ring manual roller. I manually nested all triangular gussets inside the hollow arc cutouts in Fusion 360 CAM with custom tabs to stay within our steel sheet budget.
+              </p>
+              <ul class="clean-list">
+                <li><strong>Four Aluminum Jigs:</strong> Two inverted-T jigs clamped roughly 10" apart held the rolled rail centered and perpendicular on side one, then two wide-channel jigs sandwiched the second ring so we could weld short sections without warping the circle.</li>
+                <li><strong>CNC Thermal Drift Fix:</strong> Early aluminum jigs came off the Haas Mini Mill swinging from too tight to too loose under identical CAM. After tracing the drift to spindle heat and nominal vs. actual McMaster stock dimensions, we pre-warmed the mill on lower-tolerance parts and updated parametric slots from caliper measurements of our steel.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 3: Frame & Suspension (Includes Interactive CAD <-> Built Slider on Slide 2) -->
+        <div id="tab-frame" class="tab-pane" role="tabpanel">
+          <div class="featured-layout">
+            <div class="gallery-carousel" data-gallery-id="frame">
+              <div class="gallery-stage-wrap">
+                <div class="gallery-toolbar">
+                  <span class="gallery-counter">1 / 3</span>
+                  <button type="button" class="gallery-grid-btn" aria-label="Toggle thumbnail grid view" title="View all images">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                      <circle cx="3" cy="3" r="1.4"></circle><circle cx="8" cy="3" r="1.4"></circle><circle cx="13" cy="3" r="1.4"></circle>
+                      <circle cx="3" cy="8" r="1.4"></circle><circle cx="8" cy="8" r="1.4"></circle><circle cx="13" cy="8" r="1.4"></circle>
+                      <circle cx="3" cy="13" r="1.4"></circle><circle cx="8" cy="13" r="1.4"></circle><circle cx="13" cy="13" r="1.4"></circle>
+                    </svg>
+                  </button>
+                </div>
+                <div class="gallery-stage"></div>
+                <button type="button" class="gallery-arrow prev" aria-label="Previous image">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                </button>
+                <button type="button" class="gallery-arrow next" aria-label="Next image">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </button>
+                <div class="gallery-grid-overlay"></div>
+              </div>
+              <div class="gallery-bar">
+                <span class="gallery-caption"></span>
+              </div>
+            </div>
+
+            <div class="featured-copy">
+              <h4>Thin-Wall MIG and Adjustable Suspension</h4>
+              <p>
+                The internal chassis uses 1" x 1" x 1/16" square steel tubing joined with 1/8" waterjet gussets. Instead of chasing awkward angles by eye, I clamped the waterjet gussets flush against the tubing on the fixture table as alignment guides and verified symmetry against CAD before welding.
+              </p>
+              <ul class="clean-list">
+                <li><strong>Thin-Wall Welding:</strong> Joining 1/16" steel tubing to 1/8" gussets risked burn-through at standard settings, so I dialed down MIG voltage and current and kept welds short.</li>
+                <li><strong>Machined Idlers and Preload:</strong> Bored aluminum bar stock on the manual lathe and sliced 0.95"-thick idler wheels. Four mounting holes on the hinged arm let us tune spring tension so the frame stays seated without dragging like a brake.</li>
+                <li><strong>Load Test:</strong> Tested the welded chassis with two teammates standing across the crossbeams (over 190 lb total) with negligible visible flex.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 4: Differential Concept -->
+        <div id="tab-diff" class="tab-pane" role="tabpanel">
+          <div class="featured-layout">
+            <div class="gallery-carousel" data-gallery-id="diff">
+              <div class="gallery-stage-wrap">
+                <div class="gallery-toolbar">
+                  <span class="gallery-counter">1 / 1</span>
+                  <button type="button" class="gallery-grid-btn" aria-label="Toggle thumbnail grid view" title="View all images">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                      <circle cx="3" cy="3" r="1.4"></circle><circle cx="8" cy="3" r="1.4"></circle><circle cx="13" cy="3" r="1.4"></circle>
+                      <circle cx="3" cy="8" r="1.4"></circle><circle cx="8" cy="8" r="1.4"></circle><circle cx="13" cy="8" r="1.4"></circle>
+                      <circle cx="3" cy="13" r="1.4"></circle><circle cx="8" cy="13" r="1.4"></circle><circle cx="13" cy="13" r="1.4"></circle>
+                    </svg>
+                  </button>
+                </div>
+                <div class="gallery-stage"></div>
+                <button type="button" class="gallery-arrow prev" aria-label="Previous image">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                </button>
+                <button type="button" class="gallery-arrow next" aria-label="Next image">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </button>
+                <div class="gallery-grid-overlay"></div>
+              </div>
+              <div class="gallery-bar">
+                <span class="gallery-caption"></span>
+              </div>
+            </div>
+
+            <div class="featured-copy">
+              <h4>Modified Dual-Freewheel Differential (CAD)</h4>
+              <p>
+                To allow independent pedal and motor inputs without back-driving either source while still allowing differential turning between the two hoops, I modeled a modified differential concept in Fusion 360.
+              </p>
+              <ul class="clean-list">
+                <li><strong>Overrunning Inputs:</strong> Replaces a salvaged automotive differential's crown gear with two coaxial bicycle freewheels driving the planet-pinion carrier (one for the pedal chain, one for the motor sprocket) so whichever spins faster delivers torque while the slower input freewheels.</li>
+                <li><strong>Status:</strong> This subsystem stayed in the CAD phase when the build deadline arrived; the welded chassis lower shelf was packaged to mount it later.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== HOMEPAGE TEASER -> PROJECTS PAGE ==================== -->
+    <section class="teaser-section" aria-label="More projects">
+      <div class="container">
+        <div class="reveal">
+          <h2 class="section-heading">More Work</h2>
+        </div>
+
+        <div class="teaser-grid">
+          <a href="projects.html#fsae-sidepods" class="teaser-card reveal" style="--stagger: 0;">
+            <div class="teaser-thumb">
+              <img src="images/fsae-sidepods.png" alt="Cornell Racing 2027 sidepods sketch" />
+            </div>
+            <div class="teaser-body">
+              <span class="teaser-meta">Cornell Racing · Oct. 2026 - Present</span>
+              <h3>2027 FSAE Sidepods</h3>
+              <p>Aerodynamic packaging and teardrop shaping tradeoffs balancing radiator cooling flow against drag.</p>
+            </div>
+          </a>
+
+          <a href="projects.html#trebuchet" class="teaser-card reveal" style="--stagger: 1;">
+            <div class="teaser-thumb thumb-portrait">
+              <img src="images/trebuchet-finished.jpg" alt="" class="portrait-blur-bg" aria-hidden="true" />
+              <img src="images/trebuchet-finished.jpg" alt="Welded steel whipper trebuchet" class="portrait-fg" />
+            </div>
+            <div class="teaser-body">
+              <span class="teaser-meta">Independent · Fall 2024</span>
+              <h3>Steel Whipper Trebuchet</h3>
+              <p>MIG-welded 1/8" steel whipper trebuchet (18" frame, 1 kg brass counterweight) with an adjustable release pin.</p>
+            </div>
+          </a>
+
+          <a href="projects.html#fourier" class="teaser-card reveal" style="--stagger: 2;">
+            <div class="teaser-thumb" style="background: #ffffff;">
+              <img src="images/f1-source.png" alt="Final MATLAB Fourier epicycle trace of a Williams F1 car" style="object-fit: contain; padding: 10px;" />
+            </div>
+            <div class="teaser-body">
+              <span class="teaser-meta">Independent · Fall 2026</span>
+              <h3>Fourier Epicycle Contour Tracer</h3>
+              <p>MATLAB script stitching 477 contours (5,177 points) of an F1 car silhouette into a fixed-frame-rate FFT animation.</p>
+            </div>
+          </a>
+        </div>
+
+        <div class="teaser-cta-wrap reveal" style="--stagger: 1;">
+          <a href="projects.html" class="btn btn-primary btn-view-all">View All Projects &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Brian Sanchez Saavedra &middot; Mechanical Engineering, Cornell University</span>
+      <div class="footer-links">
+        <button type="button" class="footer-copy-link" data-copy-email="bcs225@cornell.edu">bcs225@cornell.edu</button>
+        <a href="https://www.linkedin.com/in/briansanchez-saavedra" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/briansanchezsaavedra" target="_blank" rel="noopener">GitHub</a>
+        <a href="resume.html">Resume</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== LIGHTBOX ==================== -->
+  <div id="image-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Expanded image view">
+    <img id="lightbox-img" src="" alt="" />
+    <p id="lightbox-caption" class="lightbox-caption"></p>
+  </div>
+
+  <!-- Homepage Carousel Image Lists -->
+  <script>
+    window.HOME_GALLERIES = {
+      overview: [
+        { src: 'images/diwheel-frame.jpg', fill: false, caption: 'Completed 5\'4" triangular-prism MIG-welded steel chassis.' },
+        { src: 'images/diwheel-cad-full.png', cadBg: true, caption: 'Full Fusion 360 assembly of the 64" hoops, chassis, and idler layout.' },
+        { src: 'images/diwheel-hero-weld.jpg', fill: true, caption: 'MIG welding the 64" steel outer hoop inside the CNC aluminum jigs.' }
+      ],
+      hoops: [
+        { src: 'images/diwheel-hoop.jpg', fill: false, caption: 'Completed 64-inch rolled and welded steel outer hoop.' },
+        { src: 'images/diwheel-outer-setup.jpg', fill: false, caption: 'Welding table setup with the CNC aluminum jigs clamping the hoop arc.' },
+        { src: 'images/diwheel-cnc-haas.jpg', fill: false, caption: 'Machining the aluminum welding fixtures on a Haas Mini Mill.' },
+        { src: 'images/diwheel-waterjet-cam.png', cadBg: true, caption: 'Manual Fusion 360 waterjet nesting layout placing gussets inside hoop arcs.' }
+      ],
+      frame: [
+        { src: 'images/diwheel-table-jig.jpg', fill: false, caption: 'Waterjet steel gussets clamped flush as guides on the welding table.' },
+        {
+          type: 'compare',
+          before: 'images/diwheel-suspension-cad.png',
+          after: 'images/diwheel-suspension.jpg',
+          beforeLabel: 'Fusion 360 CAD',
+          afterLabel: 'Fabricated Hardware',
+          thumb: 'images/diwheel-suspension.jpg',
+          caption: 'Drag slider to compare Fusion 360 CAD with the machined aluminum idler and 4-hole spring preload arm.'
+        },
+        { src: 'images/diwheel-lathe-lead.jpg', fill: false, caption: 'Teaching teammates how to bore concentric idler holes on the manual lathe.' }
+      ],
+      diff: [
+        { src: 'images/diwheel-diff-cad.png', cadBg: true, caption: 'Fusion 360 CAD concept of the modified dual-freewheel differential.' }
+      ]
+    };
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>

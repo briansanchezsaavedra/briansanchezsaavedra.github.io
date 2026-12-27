@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume | Brian Sanchez Saavedra</title>
+  <meta name="description" content="Resume of Brian Sanchez Saavedra, Mechanical Engineering at Cornell University." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ==================== NAVIGATION ==================== -->
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand">Brian Sanchez Saavedra</a>
+
+      <div class="nav-center">
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="resume.html" class="nav-link active" aria-current="page">Resume</a>
+      </div>
+
+      <div class="nav-actions">
+        <div class="email-copy-wrap">
+          <button type="button" class="email-copy-btn" data-copy-email="bcs225@cornell.edu" aria-label="Copy email address bcs225@cornell.edu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+            <span>bcs225@cornell.edu</span>
+          </button>
+          <span class="copied-pill" role="status" aria-live="polite">Copied!</span>
+        </div>
+
+        <a href="https://www.linkedin.com/in/briansanchez-saavedra" target="_blank" rel="noopener" class="nav-icon-btn nav-social" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+          </svg>
+        </a>
+
+        <a href="https://github.com/briansanchezsaavedra" target="_blank" rel="noopener" class="nav-icon-btn nav-social" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+          </svg>
+        </a>
+
+        <!-- OPTIONAL: Dark/Light Theme Toggle (Default is Dark) -->
+        <button type="button" class="nav-icon-btn theme-toggle" aria-label="Toggle dark and light theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" id="mobile-nav-toggle" class="nav-icon-btn nav-mobile-toggle" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation">
+    <div class="mobile-drawer-links">
+      <a href="projects.html">Projects</a>
+      <a href="about.html">About</a>
+      <a href="resume.html" class="active">Resume</a>
+    </div>
+    <div class="mobile-drawer-actions">
+      <div class="email-copy-wrap">
+        <button type="button" class="email-copy-btn" data-copy-email="bcs225@cornell.edu">bcs225@cornell.edu</button>
+        <span class="copied-pill">Copied!</span>
+      </div>
+      <a href="https://www.linkedin.com/in/briansanchez-saavedra" target="_blank" rel="noopener" class="nav-link">LinkedIn</a>
+      <a href="https://github.com/briansanchezsaavedra" target="_blank" rel="noopener" class="nav-link">GitHub</a>
+    </div>
+  </div>
+
+  <!-- ==================== RESUME HEADER ==================== -->
+  <header class="page-header">
+    <div class="container reveal">
+      <h1>Resume</h1>
+      <div class="resume-actions">
+        <a href="Brian_Sanchez_Resume.pdf" download="Brian_Sanchez_Resume.pdf" class="btn btn-accent">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          Download PDF
+        </a>
+        <a href="Brian_Sanchez_Resume.pdf" target="_blank" rel="noopener" class="btn btn-secondary">
+          Open in New Tab &nearr;
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== INLINE PDF VIEWER ==================== -->
+  <main class="section-tight">
+    <div class="container">
+      <div class="resume-viewer-shell reveal">
+        <iframe
+          class="resume-embed"
+          src="Brian_Sanchez_Resume.pdf#view=FitH"
+          title="Brian Sanchez Saavedra Resume PDF"
+        ></iframe>
+
+        <div class="resume-mobile-fallback">
+          <p style="font-weight: 600; color: var(--ink); margin-bottom: 6px;">Brian_Sanchez_Resume.pdf</p>
+          <p style="font-size: 0.92rem; color: var(--ink-secondary); margin-bottom: 20px;">
+            Tap below to view or download the one-page PDF on mobile.
+          </p>
+          <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
+            <a href="Brian_Sanchez_Resume.pdf" target="_blank" rel="noopener" class="btn btn-accent">Open PDF</a>
+            <a href="Brian_Sanchez_Resume.pdf" download="Brian_Sanchez_Resume.pdf" class="btn btn-secondary">Download</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Brian Sanchez Saavedra &middot; Mechanical Engineering, Cornell University</span>
+      <div class="footer-links">
+        <button type="button" class="footer-copy-link" data-copy-email="bcs225@cornell.edu">bcs225@cornell.edu</button>
+        <a href="https://www.linkedin.com/in/briansanchez-saavedra" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/briansanchezsaavedra" target="_blank" rel="noopener">GitHub</a>
+        <a href="projects.html">Projects</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
